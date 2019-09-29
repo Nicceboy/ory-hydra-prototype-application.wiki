@@ -24,7 +24,12 @@ OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for 
 
 ## Identity provider should be implemented
 
-A web service should be implemented which handles the login and consent flow. 
+A web service should be implemented which handles the login and consent flow. User information is stored at least with [by OpenID Connect 5.1 Standard claims level.](https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims)
+
+### 2FA
+
+Should be designed in modular way, that there is possibilty add other ways
+Only one need to be implemented, such as Google Authenticator
 
 ## Resource provider (server) should be implemented
 Resource server has at least following resources:
