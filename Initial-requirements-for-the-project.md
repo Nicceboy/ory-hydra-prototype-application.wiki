@@ -27,4 +27,4 @@ OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for 
   * Use PostgreSQL as database for Hydra
   * Try to use HTTP/2 on all providers
   * Client side implemented with React
-  * 
+  * Using JWT token is discouraged as stated here: (https://www.ory.sh/docs/hydra/advanced#json-web-tokens)
