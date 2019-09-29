@@ -27,13 +27,15 @@ OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for 
 A web service should be implemented which handles the login and consent flow. 
 
 ## Resource provider (server) should be implemented
-Resource server has at least following resources:  
-**Organization**
+Resource server has at least following resources:
+  
+**Organizations**
   * Organization can contains some information about itself
   * Founder (Organization must have one user)
   * Organization has groups
   * Organization admin has access to everything, including all subgroups and user information, unless something excluded
-  * Organization has some shared data. Eg. text which is visible only to this organization  
+  * Organization has some shared data. Eg. text which is visible only to this organization
+  
 **Groups**
   * Group has admin. 
   * Group has members (Users)
