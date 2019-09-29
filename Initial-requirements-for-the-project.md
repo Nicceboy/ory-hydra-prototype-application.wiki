@@ -37,15 +37,15 @@ Resource server has at least following resources:
   * Organization has some shared data. Eg. text which is visible only to this organization
   
 **Groups**
-  * Group has admin. 
+  * Group has admin, and can't exist without it. 
   * Group has members (Users)
   * Group can contain some information. Name, purpose etc.
   * Group has some shared data. Eg. text which is visible only to this group
   
 **Users**
   * User information contains information from identity provider (OpenID Connect 5.1 Standard claims.)
-  * It should contain some extra user data, such as payment data for example, which is stored to resource server instead
-  * Only user and 
+  * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
+  * User can store some data, and set it's visibility. Private/group mode. In private mode, set visibility, otherwise nodbody sees is. In group mode, admin
 
 ## Some technical requirements
   * Use PostgreSQL as database for Hydra
