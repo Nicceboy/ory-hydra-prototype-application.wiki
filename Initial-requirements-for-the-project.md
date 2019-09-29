@@ -10,7 +10,7 @@ Shortly, implementation contains:
       * Fill inforimation, enable 2FA
     * Example: https://github.com/ory/hydra-login-consent-node
   * Application (consumer/resource provider)
-    * Actual application. In this case, maybe just user profile showcase
+    * Actual application. In this case, maybe just user organizaion/group/profile showcase
   * Following OAuth 2.0 grants (flows) should be supported at least:
     * OAuth 2.0 Authorization Code Grant (PKCE support)
 
@@ -51,6 +51,8 @@ Resource server has at least following resources:
   * User information contains information from identity provider (OpenID Connect 5.1 Standard claims.)
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
   * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
+
+
 
 ## Testing
 
