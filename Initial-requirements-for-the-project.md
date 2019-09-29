@@ -52,6 +52,10 @@ Resource server has at least following resources:
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
   * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
 
+## Testing
+
+Some organizations, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization flow with PKCE support will be tested
+
 ## Some technical requirements
   * Use PostgreSQL as database for Hydra
   * Try to use HTTP/2 on all providers
