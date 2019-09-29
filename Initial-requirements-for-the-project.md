@@ -52,7 +52,9 @@ Resource server has at least following resources:
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
   * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
 
-
+API for creating and mofifying organizations should be implemented. (No need to implementent on client)
+API for modifying user information should be added (Should be implmentend on client as well, with very simple GUI)
+API for showing all data should be added and implemented on GUI
 
 ## Testing
 
