@@ -7,10 +7,10 @@ Shortly, implementation contains:
     * Two-factor-authentication (2FA) support with modular way
     * Handles login and consent flows
     * User registration?
-      * Fill inforimation, enable 2FA
+      * Fill information, enable 2FA
     * Example: https://github.com/ory/hydra-login-consent-node
   * Application (consumer/resource provider)
-    * Actual application. In this case, maybe just user organizaion/group/profile showcase
+    * Actual application. In this case, maybe just user organization/group/profile showcase
   * Following OAuth 2.0 grants (flows) should be supported at least:
     * OAuth 2.0 Authorization Code Grant (PKCE support)
 
@@ -53,8 +53,8 @@ Resource server has at least following resources:
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
   * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
 
-API for creating and mofifying organizations and groups should be implemented. (No need to implementent on front-end)  
-API for modifying user information should be added (Should be implementend on front-end as well, with very simple GUI)  
+API for creating and modifying organizations and groups should be implemented. (No need to implement on front-end)  
+API for modifying user information should be added (Should be implemented on front-end as well, with very simple GUI)  
 API for showing all the data should be added and implemented on GUI  
 
 ## Testing
@@ -65,4 +65,4 @@ Some organizations, groups and users will be created with test data. Permissions
   * Use PostgreSQL as database for Hydra
   * Try to use HTTP/2 on all providers
   * Client side implemented with React
-  * Using JWT token is discouraged as stated here: (https://www.ory.sh/docs/hydra/advanced#json-web-tokens), however not forbidden
+  * Using JWT token as some cases is discouraged as stated here: (https://www.ory.sh/docs/hydra/advanced#json-web-tokens), however not forbidden
