@@ -24,7 +24,24 @@ OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for 
 
 A web service should be implemented which handles the login and consent flow. 
 
-## Resource provider should be implemented
+## Resource provider (server) should be implemented
+Resource server has at least following resources:
+**Organization**
+  * Organization can contains some information about itself
+  * Founder (Organization must have one user)
+  * Organization has groups
+  * Organization admin has access to everything, including all subgroups and user information, unless something excluded
+  * Organization has some shared data. Eg. text which is visible only to this organization
+**Groups**
+  * Group has admin. 
+  * Group has members (Users)
+  * Group can contain some information. Name, purpose etc.
+  * Group has some shared data. Eg. text which is visible only to this group
+
+**Users**
+  * User information contains information from identity provider (OpenID Connect 5.1 Standard claims.)
+  * It should contain some extra user data, such as payment data for example, which is stored to resource server instead
+  * Only user and 
 
 ## Some technical requirements
   * Use PostgreSQL as database for Hydra
