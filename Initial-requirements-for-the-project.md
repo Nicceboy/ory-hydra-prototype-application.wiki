@@ -1,5 +1,3 @@
-# Initial project requirements
-
 ## Abstract
 The purpose of the project is to make small but working user management project by using [ORY Hydra library](https://github.com/ory/hydra) as OAuth 2.0 authorization and OpenID Connect server. 
 
