@@ -2,15 +2,14 @@
 The purpose of the project is to make small but working user management project by using [ORY Hydra library](https://github.com/ory/hydra) as OAuth 2.0 authorization and OpenID Connect server. 
 
 Shortly, implementation contains:
-  * identity provider? Or is this already implemented by OpenID Connect provider?
-    * Contains all user information as stated [by OpenID Connnect 5.1 Standard claims.](https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims)
+  * identity provider
+    * Contains all user information as stated [by OpenID Connect 5.1 Standard claims.](https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims)
     * Two-factor-authentication (2FA) support with modular way
+    * Handles login and consent flows
   * resource provider
     * Actual application. In this case, maybe just user profile showcase
-  * OAuth 2.0 supported grants (flows) should be at least:
-    * OAuth 2.0 Authorization Code Grant
-    * OAuth 2.0 Password Grant (Maybe)
-    * Grants should use PKCE
+  * Following OAuth 2.0 grants (flows) should be supported at least:
+    * OAuth 2.0 Authorization Code Grant (PKCE support)
 
   * Integration tests. (And maybe unit tests as well)
 
@@ -18,8 +17,14 @@ Ideally very minimal but working application will be implemented, with comprehen
 
 ## OAuth 2.0
 
-OAuth 2.0 should implement/take use of  [Proof Key for Code Exchange](https://oauth.net/2/pkce/) (PKCE) (RFC 7636)
+OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for Code Exchange](https://oauth.net/2/pkce/) (PKCE) (RFC 7636)
 
 ## Identity provider should be implemented
 
 ## Resource provider should be implemented
+
+## Some technical requirements
+  * Use PostgreSQL as database for Hydra
+  * Try to use HTTP/2 on all providers
+  * Client side implemented with React
+  * 
