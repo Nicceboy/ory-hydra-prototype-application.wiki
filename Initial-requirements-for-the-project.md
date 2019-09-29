@@ -28,7 +28,7 @@ A web service should be implemented which handles the login and consent flow. Us
 
 ### 2FA
 
-Should be designed in modular way, that there is possibilty add other ways
+Should be designed in modular way, that there is possibilty add other ways rather easily.
 Only one need to be implemented, such as Google Authenticator
 
 ## Resource provider (server) should be implemented
@@ -50,7 +50,7 @@ Resource server has at least following resources:
 **Users**
   * User information contains information from identity provider (OpenID Connect 5.1 Standard claims.)
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
-  * User can store some data, and set it's visibility. Private/group mode. In private mode, set visibility, otherwise nodbody sees is. In group mode, admin
+  * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
 
 ## Some technical requirements
   * Use PostgreSQL as database for Hydra
