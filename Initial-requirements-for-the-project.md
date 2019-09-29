@@ -57,9 +57,11 @@ API for creating and modifying organizations and groups should be implemented. (
 API for modifying user information should be added (Should be implemented on front-end as well, with very simple GUI)  
 API for showing all the data should be added and implemented on GUI  
 
+NOTE: Resource server has it's own client, which makes requests to back-end to fetch data for example about the organizations and it's users: Server is not providing/dynamically generating static HTML on requests.
+
 ## Testing
 
-Some organizations, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization flow with PKCE support will be tested
+Some organizations, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization Code Grant flow with PKCE support will be tested
 
 ## Some technical requirements
   * Use PostgreSQL as database for Hydra
