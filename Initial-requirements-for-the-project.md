@@ -9,7 +9,7 @@ Shortly, implementation contains:
     * User registration?
       * Full inforimation, enable 2FA
     * Example: https://github.com/ory/hydra-login-consent-node
-  * resource provider
+  * Application (consumer/resource provider)
     * Actual application. In this case, maybe just user profile showcase
   * Following OAuth 2.0 grants (flows) should be supported at least:
     * OAuth 2.0 Authorization Code Grant (PKCE support)
