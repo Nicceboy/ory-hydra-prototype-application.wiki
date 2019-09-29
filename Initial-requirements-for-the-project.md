@@ -7,7 +7,7 @@ Shortly, implementation contains:
     * Two-factor-authentication (2FA) support with modular way
     * Handles login and consent flows
     * User registration?
-      * Full inforimation, enable 2FA
+      * Fill inforimation, enable 2FA
     * Example: https://github.com/ory/hydra-login-consent-node
   * Application (consumer/resource provider)
     * Actual application. In this case, maybe just user profile showcase
