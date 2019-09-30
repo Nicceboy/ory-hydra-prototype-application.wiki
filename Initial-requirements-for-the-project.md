@@ -73,3 +73,4 @@ Some organizations, groups and users will be created with test data. Permissions
 ## Summary
   * Two small NodeJS back-ends should developed: for identity provider and for consumer/resource server
   * Two small front-end apps with React: for identity provider as login/consent UI and for resource server to show simple resources
+  * Integration tests to test whole system
