@@ -26,6 +26,11 @@ OAuth 2.0 Authorization Code Grant should implement/take use of  [Proof Key for 
 
 A web service should be implemented which handles the login and consent flow. User information is stored at least with [by OpenID Connect 5.1 Standard claims level.](https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims)
 
+User information modification/acquiring should be added.
+User registration added.
+
+**It is recommended to document/design** API endpoints with [OpenAPI 3.0 specification](https://github.com/OAI/OpenAPI-Specification)
+
 ### 2FA
 
 Should be designed in modular way, that there is possibilty add other ways rather easily.
@@ -56,6 +61,8 @@ Resource server has at least following resources:
 API for creating and modifying organizations and groups should be implemented. (No need to implement on front-end)  
 API for modifying user information should be added (Should be implemented on front-end as well, with very simple GUI)  
 API for showing all the data should be added and implemented on GUI  
+
+**It is recommended to document/design** API endpoints with [OpenAPI 3.0 specification](https://github.com/OAI/OpenAPI-Specification)
 
 NOTE: Resource server has it's own client, which makes requests to back-end to fetch data for example about the organizations and it's users: Server is not providing/dynamically generating static HTML on requests.
 
