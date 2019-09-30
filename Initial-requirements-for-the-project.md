@@ -64,7 +64,12 @@ NOTE: Resource server has it's own client, which makes requests to back-end to f
 Some organizations, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization Code Grant flow with PKCE support will be tested
 
 ## Some technical requirements
+  * There was some talk, that NodeJS was the choice of back-end programming
+  * Client side apps implemented with React
   * Use PostgreSQL as database for Hydra
   * Try to use HTTP/2 on all providers
-  * Client side implemented with React
   * Using JWT token as some cases is discouraged as stated here: (https://www.ory.sh/docs/hydra/advanced#json-web-tokens), however not forbidden
+
+## Summary
+  * Two small NodeJS back-ends should developed: for identity provider and for consumer/resource server
+  * Two small front-end apps with React: for identity provider as login/consent UI and for resource server to show simple resources
