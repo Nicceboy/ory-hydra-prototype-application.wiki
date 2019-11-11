@@ -79,7 +79,7 @@ NOTE: Resource server has it's own client, which makes requests to back-end to f
   * Brief description of the purpose
   * Contains at least url, and possible parameters
   * Response(s) format
-* At least single diagram which describes single user login process, and user information acquiring from the resource server
+* At least single diagram which describes single user login process, and user information acquiring(groups, admin level) from the resource server
 * Brief documentation from the database models (what is stored and how)
 * Brief descriptions of the source code, in file level(=purpose of the file)
   * If there is time, brief descriptions in class/module/function level
