@@ -30,21 +30,21 @@ User information modification/acquiring should be added.
 User registration added.
 
 **It is recommended to document/design** API endpoints with [OpenAPI 3.0 specification](https://github.com/OAI/OpenAPI-Specification)
-
+  * Left out unless spare time
 ### 2FA
 
-Should be designed in modular way, that there is possibilty add other ways rather easily.
+Should be designed in modular way, that there is possibility add other ways rather easily.
 Only one need to be implemented, such as Google Authenticator
 
 ## Resource provider (server) should be implemented
 Resource server has at least following resources:
   
-**Organizations**
-  * Organization can contains some information about itself
-  * Founder (Organization must have one user)
-  * Organization has groups
-  * Organization admin has access to everything, including all subgroups and user information, unless something excluded
-  * Organization has some shared data. Eg. text which is visible only to this organization
+~**Organizations**~
+  ~* Organization can contains some information about itself~  
+  ~* Founder (Organization must have one user)~  
+  ~* Organization has groups~  
+  ~* Organization admin has access to everything, including all subgroups and user information, unless something excluded~  
+  ~* Organization has some shared data. Eg. text which is visible only to this organization~  
   
 **Groups**
   * Group has admin, and can't exist without it. 
@@ -58,17 +58,34 @@ Resource server has at least following resources:
   * It should contain some extra user information, such as payment data for example, which is stored to resource server instead
   * User can store some data, and set it's visibility. There is private/group mode. In private mode, set visibility per user, otherwise nobody sees is. In group mode, group sees it. Group admin and organization admin always sees it.
 
-API for creating and modifying organizations and groups should be implemented. (No need to implement on front-end)  
-API for modifying user information should be added (Should be implemented on front-end as well, with very simple GUI)  
-API for showing all the data should be added and implemented on GUI  
+API for creating and modifying ~organizations and~ groups should be implemented. (No need to implement on front-end)  
+~API for modifying user information should be added (Should be implemented on front-end as well, with very simple GUI)~
+  * GUI left out, API for modification enough with single request. For example just POST method
+API for showing all the data should be added ~and implemented on GUI~  
 
-**It is recommended to document/design** API endpoints with [OpenAPI 3.0 specification](https://github.com/OAI/OpenAPI-Specification)
+~**It is recommended to document/design** API endpoints with [OpenAPI 3.0 specification](https://github.com/OAI/OpenAPI-Specification)~  
+  * Changed: only if there is extra time
 
 NOTE: Resource server has it's own client, which makes requests to back-end to fetch data for example about the organizations and it's users: Server is not providing/dynamically generating static HTML on requests.
 
 ## Testing
 
-Some organizations, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization Code Grant flow with PKCE support will be tested
+~Some organizations~, groups and users will be created with test data. Permissions against each other will be tested with integration tests. OAuth2 Authorization Code Grant flow with PKCE support will be tested
+
+## Documentation part
+
+* All steps which are required to start each of the applications (Resource server back-end, front-end, identity provided back-end, front-end, hydra)
+* Document all API endpoints/routes **created by you**
+  * Brief description of the purpose
+  * Contains at least url, and possible parameters
+  * Response(s) format
+* At least single diagram which describes single user login process, and user information acquiring from the resource server
+* Brief documentation from the database models (what is stored and how)
+* Brief descriptions of the source code, in file level(=purpose of the file)
+  * If there is time, brief descriptions in class/module/function level
+* How to run tests, how they are done?
+* Document all possible problems or issues you encountered during project
+
 
 ## Some technical requirements
   * There was some talk, that NodeJS was the choice of back-end programming
